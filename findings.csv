@@ -1,0 +1,11 @@
+Detection,Severity,Name,Email,User Type,Detail,Control References
+DORMANT_PRIVILEGED,CRITICAL,Frank Gill,frank.gill@lab.com,employee,"Privileged account, no login in 30+ days (or never)",GDPR Art.32; ISO 27701 A.8.2 privileged access; NIST AC-2(3)
+DORMANT_PRIVILEGED,CRITICAL,Karl Mann,karl.mann@lab.com,contractor,"Privileged account, no login in 30+ days (or never)",GDPR Art.32; ISO 27701 A.8.2 privileged access; NIST AC-2(3)
+CONTRACTOR_ADMIN,HIGH,Gina Hall,gina.hall@lab.com,contractor,Non-employee holds privileged/admin access,ISO 27701 A.8.2; NIST AC-6 least privilege
+CONTRACTOR_ADMIN,HIGH,Karl Mann,karl.mann@lab.com,contractor,Non-employee holds privileged/admin access,ISO 27701 A.8.2; NIST AC-6 least privilege
+DORMANT_ACCOUNT,HIGH,Dan Evans,dan.evans@lab.com,employee,"Active account, no login in 90+ days (or never)",GDPR Art.32; ISO 27701 A.5.18; SOX ITGC user access review
+DORMANT_ACCOUNT,HIGH,Erin Foss,erin.foss@lab.com,employee,"Active account, no login in 90+ days (or never)",GDPR Art.32; ISO 27701 A.5.18; SOX ITGC user access review
+DORMANT_ACCOUNT,HIGH,Frank Gill,frank.gill@lab.com,employee,"Active account, no login in 90+ days (or never)",GDPR Art.32; ISO 27701 A.5.18; SOX ITGC user access review
+DORMANT_ACCOUNT,HIGH,Karl Mann,karl.mann@lab.com,contractor,"Active account, no login in 90+ days (or never)",GDPR Art.32; ISO 27701 A.5.18; SOX ITGC user access review
+DORMANT_ACCOUNT,HIGH,Quin Tate,quin.tate@lab.com,employee,"Active account, no login in 90+ days (or never)",GDPR Art.32; ISO 27701 A.5.18; SOX ITGC user access review
+SOD_CONFLICT,HIGH,Ada Jones,ada.jones@lab.com,employee,Conflicting access: Finance-AP + Finance-Approvers,ISO 27701 A.5.3 segregation of duties; SOX ITGC; NIST AC-5
