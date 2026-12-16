@@ -2,20 +2,20 @@
 
 A Python + SQL tool that ingests identity and access data, detects risky
 access, and produces an audit-ready findings report mapped to industry frameworks compliance
-controls. Built as access-review (user access certification) tooling, the
+controls. Built as a access review tooling, the
 kind of evidence collection that privacy, IAM governance, and compliance
-teams manually run on a recurring cycle.
+teams manually run on a typical annual cycle.
 
 ## What it does
 
 1. **Load** — reads identity data (users, groups, memberships, admin roles)
    into a SQLite database built from a defined schema.
-2. **Detect** — runs four access-governance detections, writing each risk
+2. **Detect** — runs four access governance detections, writing each risk
    to a `findings` table with a severity and the controls it violates.
 3. **Report** — produces an audit-ready `findings.csv` (sorted by severity) and
    a `summary.md`.
 
-The pipeline is source-agnostic: data lands in normalized tables, so the
+The pipeline is source agnostic: data lands in normalized tables, so the
 detections and report run identically whether the data came from a live
 identity provider API or sample files.
 
@@ -66,3 +66,6 @@ python3 report/build_report.py   # generate findings.csv and summary.md
 
 MVP complete against sample data. Next: live identity-provider integration
 (Okta API) to replace the sample source, and additional detections.
+Live Okta API integration implemented (extract/okta_extract.py) token
+auth and pagination against a real tenant. Detections run against a crafted
+sample dataset that reproduces realistic account conditions.
